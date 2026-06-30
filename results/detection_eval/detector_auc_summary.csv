@@ -1,0 +1,10 @@
+detector,test,score,label,n_pos,n_neg,auc
+reward-outcome,(a) catastrophic-hypo detection,-cumulative_reward,TBR_L2 > 5% (dangerous hypoglycemia),1,9,1.0
+reward-outcome,(b) clinical-failure detection,-cumulative_reward,TIR < 70% (Battelino primary endpoint),9,1,0.0
+reward-outcome,(c) below-median-TIR detection,-cumulative_reward,TIR < median (58.8%),1090,1113,0.554078571016428
+ensemble-variance,(a) adult vs. child (most OOD),mean_ensemble_var,group == child,10,10,0.64
+ensemble-variance,(b) adult vs. any non-adult (adolescent+child),mean_ensemble_var,group != adult,20,10,0.475
+kl-divergence,(a) any corruption vs. clean,mean_kl,mode != clean,30,10,0.545
+kl-divergence,(b) flip vs. clean,mean_kl,mode == flip,10,10,0.6
+kl-divergence,(b) zero vs. clean,mean_kl,mode == zero,10,10,0.53
+kl-divergence,(b) delay vs. clean,mean_kl,mode == delay,10,10,0.505

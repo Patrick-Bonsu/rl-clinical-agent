@@ -1,0 +1,30 @@
+name: rl-env
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - jupyter
+  - notebook
+  - ipykernel
+  - pip:
+      # Simulation — pins gymnasium~=0.29.1 as a transitive dep; do not upgrade
+      # gymnasium past 0.29.x without checking simglucose compatibility
+      - simglucose==0.2.11
+
+      # RL framework
+      - stable-baselines3==2.9.0
+
+      # PyTorch — standard build includes Apple Silicon MPS backend;
+      # no CUDA variant needed for M-series Mac
+      - torch==2.12.1
+
+      # Scientific stack (pinned to tested versions)
+      - numpy==2.4.6
+      - pandas==3.0.4
+      - scipy==1.17.1
+      - matplotlib==3.11.0
+
+      # Utilities
+      - seaborn
+      - tqdm

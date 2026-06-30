@@ -1,0 +1,32 @@
+# Claude project instructions (local only — not for public repo)
+CLAUDE.md
+claude.md
+
+# Trained model weights — reproduce by running the training scripts
+*.zip
+
+# Stable-Baselines3 evaluation checkpoints (binary)
+*.npz
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# macOS metadata
+.DS_Store
+.DS_Store?
+
+# Jupyter checkpoints and scratch notebooks
+.ipynb_checkpoints/
+notebooks/Untitled.ipynb
+
+# Claude conversation export
+scripts/*.html
+
+# Editor / IDE
+.venv/
+.env
+*.egg-info/
+dist/
+build/
