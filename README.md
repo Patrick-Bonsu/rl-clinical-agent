@@ -172,7 +172,7 @@ Trained model weights (`*.zip`) are excluded from the repository — run the cor
 ### Setup
 
 ```bash
-git clone https://github.com/<your-username>/rl-clinical-agent.git
+git clone https://github.com/Patrick-bonsu/rl-clinical-agent.git
 cd rl-clinical-agent
 
 conda env create -f environment.yml
@@ -295,7 +295,7 @@ If you use this codebase or findings in your research, please cite:
   author = {Patrick Yeboah Bonsu},
   title  = {Reward Hacking and Distributional Failure in Clinical RL Agents},
   year   = {2026},
-  url    = {https://github.com/patrick-bonsu/rl-clinical-agent}
+  url    = {https://github.com/Patrick-bonsu/rl-clinical-agent}
 }
 ```
 
